@@ -1,0 +1,59 @@
+{
+  "site": "Bali Yoga Institute",
+  "originalUrl": "https://www.baliyogainstitute.com/",
+  "originalDomain": "baliyogainstitute.com",
+  "siteType": "multi-page",
+  "industry": "yoga-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Cormorant Garamond (closest readable match to raster logo)",
+    "allowed": ["Cormorant Garamond"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#173b2e", "#b49756"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "non-sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.3,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": true,
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#12 Organic Modernism + #101 Luxury Editorial",
+    "supporting": ["#97 Biophilic Design"],
+    "layout": ["#62 Asymmetric Grid Design", "#64 Full-Bleed Image Design"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "Consolidated one-page marketing home with dedicated course, booking, contact and legal routes.",
+    "Unwanted inter-section gaps must be <= 5px; intentional readable internal padding is retained.",
+    "Exact logo font is unavailable; Cormorant Garamond is the documented closest readable match.",
+    "No sample testimonials are used.",
+    "Booking and contact submissions remain in preview mode until real business endpoints are supplied.",
+    "Legal text requires client-approved copy.",
+    "Typography scale increased to 120% across all 66 declarations on user request."
+  ]
+}

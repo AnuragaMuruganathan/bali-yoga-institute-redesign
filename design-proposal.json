@@ -1,0 +1,18 @@
+{
+  "site": "baliyogainstitute",
+  "industry": "yoga-school",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#101 Luxury Editorial"],
+    "layout": ["#62 Asymmetric Grid Design", "#64 Full-Bleed Image Design"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Cormorant Garamond"],
+  "palette": ["#173b2e", "#f5f1e8", "#b49756"],
+  "hero": "asymmetric split editorial: concise brand heading left, full-height temple-arch original yoga photograph right",
+  "sections": ["split hero", "editorial practice statement", "four-course photographic grid", "forest feature ledger", "student-life image tabs", "Bali travel mosaic", "resource index", "accordion FAQ", "split closing"],
+  "motifs": ["temple-gate arch and palm-shadow detail derived from the original logo"],
+  "components": ["CourseCards", "StudentLifeTabs", "ResponsivePicture", "EnquiryForm", "CompactFooter"],
+  "header": "non-sticky, original logo left, direct links centered, booking action right, inline expanding mobile menu",
+  "footer": "compact forest footer with useful routes and matching responsive typography"
+}
